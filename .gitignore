@@ -1,0 +1,12 @@
+# Python & virtual envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Real Excel data & secrets
+branch_data.xlsx
+*.xlsm
+*.xlsx
+.env
+.streamlit/secrets.toml
